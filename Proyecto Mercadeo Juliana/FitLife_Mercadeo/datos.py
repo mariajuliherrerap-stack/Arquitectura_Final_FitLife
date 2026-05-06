@@ -1,0 +1,1 @@
+niveles = ['Bronce', 'Plata', 'Oro']
